@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1787345040ad58d42ac5e3e9f283acf9, type: 3}
+  m_Name: Wati
+  m_EditorClassIdentifier: Assembly-CSharp::NPCData
+  npcId: wati
+  displayName: Wati
+  schedule:
+  - startHour: 5
+    locationId: dock
+    activity: buying the morning catch
+  - startHour: 7
+    locationId: market
+    activity: selling at her stall
+  - startHour: 16
+    locationId: dock
+    activity: buying the afternoon catch
+  - startHour: 17
+    locationId: market
+    activity: packing up her stall
+  dialogue: {fileID: 11400000, guid: 82663cf0521b5f5488cb2fdf342bbbd4, type: 2}
+  friendlyDialogue: {fileID: 11400000, guid: 78cf79e31c4652a44a78e292ec03763d, type: 2}
+  unfriendlyDialogue: {fileID: 11400000, guid: 428a7dcc1bc37ae47a8fb68ab6ff18a4, type: 2}
+  friendlyThreshold: 20
+  unfriendlyThreshold: -20

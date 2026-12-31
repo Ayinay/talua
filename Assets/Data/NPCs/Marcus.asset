@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1787345040ad58d42ac5e3e9f283acf9, type: 3}
+  m_Name: Marcus
+  m_EditorClassIdentifier: Assembly-CSharp::NPCData
+  npcId: 
+  displayName: Marcus
+  schedule:
+  - startHour: 7
+    locationId: market
+    activity: 
+  - startHour: 10
+    locationId: dock
+    activity: 
+  dialogue: {fileID: 11400000, guid: 2b4408053dc10c049aa346e7741056f9, type: 2}
+  friendlyDialogue: {fileID: 11400000, guid: e7aab8d068c686d4d8912ae3110c660f, type: 2}
+  unfriendlyDialogue: {fileID: 11400000, guid: 19d8d6b69f50fda4e9d7380d28c5117e, type: 2}
+  friendlyThreshold: 15
+  unfriendlyThreshold: -15

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: faa93d4a400b4a941b6842d5d63aff29, type: 3}
+  m_Name: Wati_Neutral
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  nodes:
+  - text: Fresh catch, fresh gossip! Which are you after?
+    nextNode: -1
+    choices:
+    - text: What's the gossip?
+      nextNode: 1
+      townReputationChange: 1
+      affinityChange: 5
+    - text: Just browsing.
+      nextNode: 2
+      townReputationChange: 0
+      affinityChange: 0
+    - text: I heard your prices are a rip-off.
+      nextNode: 3
+      townReputationChange: -6
+      affinityChange: -10
+  - text: Dirk pretends he hates visitors, but he never stops talking about them. Don't tell him I said so. Now, buying anything?
+    nextNode: -1
+    choices: []
+  - text: Browse as long as you like. Just don't poke the fish.
+    nextNode: -1
+    choices: []
+  - text: Rip-off? Say that again and by sundown the whole harbor will know your name. And not kindly.
+    nextNode: -1
+    choices: []

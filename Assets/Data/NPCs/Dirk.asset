@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1787345040ad58d42ac5e3e9f283acf9, type: 3}
+  m_Name: Dirk
+  m_EditorClassIdentifier: Assembly-CSharp::NPCData
+  npcId: dirk
+  displayName: Dirk
+  schedule:
+  - startHour: 6
+    locationId: dock
+    activity: mending nets
+  - startHour: 12
+    locationId: market
+    activity: buying lunch
+  - startHour: 13
+    locationId: dock
+    activity: repairing his boat
+  - startHour: 19
+    locationId: market
+    activity: eating supper at a stall
+  - startHour: 21
+    locationId: dock
+    activity: sleeping on his boat
+  dialogue: {fileID: 11400000, guid: 2eb5ad01836824b4eb4445930cea40dd, type: 2}
+  friendlyDialogue: {fileID: 11400000, guid: 8cea6f9d77e8e0f48b0650b17ff69fbf, type: 2}
+  unfriendlyDialogue: {fileID: 11400000, guid: c4bb9bf32bd45724ebaa8a67d335f313, type: 2}
+  friendlyThreshold: 20
+  unfriendlyThreshold: -20

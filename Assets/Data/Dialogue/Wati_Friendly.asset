@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: faa93d4a400b4a941b6842d5d63aff29, type: 3}
+  m_Name: Wati_Friendly
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  nodes:
+  - text: There you are! Half the market's been saying nice things about you.
+    nextNode: -1
+    choices:
+    - text: That's kind of them.
+      nextNode: 1
+      townReputationChange: 3
+      affinityChange: 4
+    - text: Do they pay you to say that?
+      nextNode: 2
+      townReputationChange: 0
+      affinityChange: 3
+  - text: Kind has nothing to do with it. Word travels, and yours is good. Here, take a little something for the road.
+    nextNode: -1
+    choices: []
+  - text: Ha! Cheeky. Only the fish pay me. Come back anytime.
+    nextNode: -1
+    choices: []
